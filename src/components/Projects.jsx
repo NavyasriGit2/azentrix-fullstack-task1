@@ -1,4 +1,3 @@
-import React from 'react';
 import { ArrowUpRight, Folder } from 'lucide-react';
 
 const Projects = () => {
